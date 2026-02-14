@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: url("bg.jpg") no-repeat top center/contain;
+  background-color: black;
+  overflow-x: hidden;
+}
+
+/* Floating hearts */
+.hearts {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.hearts span {
+  position: absolute;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp 8s linear infinite;
+  opacity: 0.8;
+}
+
+.hearts span:nth-child(1) { left: 5%;  animation-delay: 0s;  }
+.hearts span:nth-child(2) { left: 15%; animation-delay: 2s;  }
+.hearts span:nth-child(3) { left: 25%; animation-delay: 4s;  }
+.hearts span:nth-child(4) { left: 35%; animation-delay: 1s;  }
+.hearts span:nth-child(5) { left: 45%; animation-delay: 3s;  }
+.hearts span:nth-child(6) { left: 55%; animation-delay: 5s;  }
+.hearts span:nth-child(7) { left: 65%; animation-delay: 1.5s;}
+.hearts span:nth-child(8) { left: 75%; animation-delay: 3.5s;}
+.hearts span:nth-child(9) { left: 85%; animation-delay: 2.5s;}
+.hearts span:nth-child(10){ left: 95%; animation-delay: 4.5s;}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 0; }
+  10% { opacity: 1; }
+  100% { transform: translateY(-110vh) scale(1.3); opacity: 0; }
+}
+
+/* Overlay & content */
+.overlay {
+  min-height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  position: relative;
+  z-index: 2;
+}
+
+.container {
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  margin-bottom: 25px;
+  opacity: 0.85;
+}
+
+.card {
+  background: rgba(255, 0, 0, 0.75);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  line-height: 1.6;
+}
+
+.love-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: hotpink;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.love-btn:hover {
+  opacity: 0.9;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
